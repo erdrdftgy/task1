@@ -15,4 +15,4 @@ mosaic = warped.copy()
 mosaic[0:image1.shape[0], 0:image1.shape[1]] = image1
 
 cv2.imwrite('final_mosaic.jpg', mosaic)
-print("Mosaic created successfully!")
+print("Mosaic created succesfully!")
